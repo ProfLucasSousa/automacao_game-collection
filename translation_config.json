@@ -1,0 +1,6 @@
+{
+  "input_file": "c:/Users/Lucas/Downloads/json/games_round1_v2_enriched.json",
+  "output_file": "c:/Users/Lucas/Downloads/json/games_round1_v2_translated.json",
+  "start_index": 0,
+  "limit": null
+}

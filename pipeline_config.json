@@ -1,0 +1,32 @@
+{
+  "input_file": "c:/Users/Lucas/Downloads/json/games_round1_v2.json",
+  "output_file": "c:/Users/Lucas/Downloads/json/games_round1_v2_enriched.json",
+  "limit": null,
+  "youtube_api_key": "",
+  "settings": {
+    "delay_between_games": 0.5,
+    "youtube_search_queries": [
+      "{name} official trailer",
+      "{name} trailer oficial",
+      "{name} {year} official trailer",
+      "{name} {year} trailer",
+      "{name} gameplay trailer",
+      "{name} trailer pt-br"
+    ],
+    "stores_to_search": [
+      "Steam",
+      "Epic",
+      "GOG"
+    ],
+    "timeout": 10,
+    "retry_attempts": 2
+  },
+  "filters": {
+    "skip_if_has_trailer": false,
+    "skip_if_has_stores": false,
+    "only_classification": [],
+    "only_source": [],
+    "min_year": null,
+    "max_year": null
+  }
+}
